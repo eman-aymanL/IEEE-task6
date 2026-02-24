@@ -1,0 +1,276 @@
+/* body  */
+*{
+    margin: 0;
+     font-family: "Caveat", cursive;
+}
+img{
+    width: 100%;
+}
+h2{
+    color: #BFAF10;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+i{
+    color: #403531;
+    margin-bottom: 1rem;
+}
+
+
+/* navbar */
+.logo img{
+    width: 180px;
+    border-radius: 50%;
+}
+#navBar{
+    background-color: #756457;
+    padding:10px 5px;
+    box-shadow: 2px 2px 5px gray;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 0.7rem;
+}
+ul{
+    list-style: none;
+}
+ul li{
+    padding: 10px 0;
+}
+a:hover {
+    color: wheat;
+}
+@media screen and (min-width: 1024px) {
+    ul{
+        display: flex;
+        justify-content: center;
+        gap: 80px;
+    }
+    #navBar{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    
+}
+
+/* home */
+#home{
+    background-image: url('./images/hero.jpg');
+    height: calc(100vh - 200px);
+    background-size: cover;
+}
+.homeContent{
+    color: white;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    column-gap: 30px;
+}
+ .homeContent h1{
+    font-size: 1.5rem;
+}
+.homeContent h4{
+    font-size: 1rem;
+    animation-name: textAnimation;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    color: #F4EA24;
+} 
+
+@keyframes textAnimation {
+    0%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 50%;
+    }
+    75%{
+        opacity: 75%;
+    }
+    100%{
+        opacity: 100%;
+    }
+}
+@media screen and (min-width: 1024px){
+    #home{
+        height: calc(100vh - 100px);
+    }
+}
+
+
+/* about  */
+#about{
+    padding: 3rem 1rem;
+    background-color: #E4DED8;
+}
+.aboutContent .outer{
+    width: 80%;
+    margin: auto;
+}
+.aboutContent{
+    padding: 1rem;
+}
+.aboutContent .aboutText{
+    margin-top: 1rem;
+}
+.aboutContent h4{
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+@media screen and (min-width: 1024px) {
+    .aboutContent{
+        display: flex;
+    }
+    .aboutText{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        
+    }
+    .aboutContent .outer{
+        width:40%
+    }
+    
+}
+
+/* menu  */
+#menu{
+     padding: 3rem 1rem;
+    background-color: #403531;
+}
+.menuCard{
+    width: 80%;
+    margin:3rem auto;
+    border-radius: 3rem;
+}
+.menuCard img{
+    border-radius: 2rem;
+    transition: all 0.2s;
+}
+
+.menuCard:hover .outer img {
+  transform: scale(1.05); 
+}
+.menuCards{
+    gap: 1.5rem;
+    text-align: center;
+}
+.menuCard h4{
+    color: whitesmoke;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+@media screen and (min-width: 1024px) {
+    .menuCards{
+        display: flex;
+    }
+    
+}
+
+/* services  */
+#services{
+    background-color: #403531;
+    padding: 3rem 1rem;
+}
+.service-card{
+    width: 35%;
+    padding: 1rem;
+}
+.services-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+.card-one{
+    border-top-left-radius: 2rem;
+    background-image: linear-gradient(to right,#E4DED8,#BFAF10);
+}
+.card-two{
+    border-top-right-radius: 2rem;
+     background-image: linear-gradient(to left,#E4DED8,#BFAF10);
+}
+.card-three{
+    border-bottom-left-radius: 2rem;
+     background-image: linear-gradient(to right,#E4DED8,#BFAF10);
+}
+.card-four{
+    border-bottom-right-radius: 2rem;
+     background-image: linear-gradient(to left,#E4DED8,#BFAF10);
+}
+
+/* contact  */
+
+iframe{
+    width: 100%;
+    height: 40vh;
+    margin-top: 1.5rem;
+}
+
+#contact{
+     padding: 3rem 1rem;
+    background-color: #E4DED8;
+   
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    font-size: 0.8rem;
+    justify-content: center;
+}
+form input{
+    width: 100%;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+}
+@media screen and (min-width: 1024px) {
+   .contactContent{
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+    form{
+        width: 40%;
+    }
+    iframe{
+        width: 40%;
+    }
+}
+
+
+/* footer  */
+#footer{
+    background-color: #756457;
+    padding: 3rem;
+    text-align: center;
+    color: whitesmoke;
+    font-size: 0.7rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 1024px) {
+    html{
+        font-size: 35px;
+    }
+    
+}
