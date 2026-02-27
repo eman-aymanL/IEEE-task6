@@ -3,6 +3,9 @@
     margin: 0;
      font-family: "Caveat", cursive;
 }
+html{
+    scroll-behavior: smooth;
+}
 img{
     width: 100%;
 }
@@ -230,6 +233,20 @@ form input{
     width: 100%;
     border-radius: 0.5rem;
     padding: 0.5rem;
+}
+button{
+    width: 30%;
+    background-color: #403531;
+    color: #BFAF10;
+    font-weight: bolder;
+    font-size: 0.5rem;
+    border-radius: 2rem;
+    margin: 1rem auto;
+    padding: 0.3rem ;
+    transition: all 0.3s;
+}
+button:hover{
+    transform: scale(1.05); 
 }
 @media screen and (min-width: 1024px) {
    .contactContent{
